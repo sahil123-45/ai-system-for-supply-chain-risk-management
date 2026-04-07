@@ -1,6 +1,6 @@
 # AI System for Supply Chain Risk Management
 
-An AI-powered system for identifying, analysing, and mitigating risks in supply chains.
+An AI-powered system for identifying, analyzing, and mitigating risks in supply chains.
 
 ## Project Structure
 
